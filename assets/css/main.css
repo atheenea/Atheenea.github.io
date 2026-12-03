@@ -342,10 +342,10 @@ img { display: block; max-width: 100%; }
 
 /* ─── Prose ─────────────────────────────────────────────────── */
 .prose h2 {
-  font-size: 24px;
+  font-size: 32px;
   font-weight: 700;
-  margin: 40px 0 12px;
-  letter-spacing: -0.3px;
+  margin: 48px 0 12px;
+  letter-spacing: -0.5px;
 }
 
 .prose h3 {
@@ -441,46 +441,38 @@ img { display: block; max-width: 100%; }
 
 /* ─── Footer ─────────────────────────────────────────────────── */
 .site-footer {
-  padding: 43px 0 35px;
+  padding: 36px 0 32px;
   background: rgba(210,190,242,0.55);
 }
 
 .footer-inner {
   display: flex;
   align-items: center;
+  gap: 20px;
   flex-wrap: wrap;
-}
-
-.footer-brand {
-  font-weight: 700;
-  font-size: 16px;
 }
 
 .footer-links {
   display: flex;
-  gap: 20px;
-  margin-left: auto;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
 }
 
 .footer-links a {
   font-size: 14px;
   color: var(--fg-muted);
   transition: color 0.15s;
-}
-.footer-links a:hover { color: var(--fg); }
-
-.footer-social {
-  color: var(--fg-muted);
+  padding: 8px 10px;
   display: flex;
   align-items: center;
-  margin-left: auto;
-  transition: color 0.15s;
 }
-.footer-social:hover { color: var(--fg); }
+.footer-links a:hover { color: var(--fg); }
 
 .footer-copy {
   font-size: 13px;
   color: var(--fg-muted);
+  margin-left: auto;
 }
 
 /* ─── Mobile Drawer ─────────────────────────────────────────── */

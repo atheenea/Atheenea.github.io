@@ -32,7 +32,7 @@ I love reading books and can't wait for the next release. But keeping track of u
 - **Release day notifications**: get notified on the exact day a book or audiobook releases
 - **Home screen at a glance**: a countdown to your next release, plus counters for books that need your attention
 - **Watchlist and Archive**: books stay on your list until you've got them, then you check them off
-- **Search**: find any book you added by title, author or note
+- **Search**: find any book you added by title or author
 - **No release date yet?** Add the book anyway and pick a day to be reminded to check back
 
 ### Privacy
@@ -40,5 +40,9 @@ I love reading books and can't wait for the next release. But keeping track of u
 Your data lives only on your device, so no account is needed. No ads, either.
 
 See [Privacy Policy](/apps/nextbook/privacy/) for details.
+
+### Questions?
+
+See [Support](/support/) for answers.
 
 

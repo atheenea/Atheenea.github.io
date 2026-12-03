@@ -17,12 +17,12 @@ title = "Atheenea"
     url = "/about/"
     weight = 2
   [[menu.main]]
-    name = "Privacy"
-    url = "/privacy/"
+    name = "Support"
+    url = "/support/"
     weight = 3
   [[menu.main]]
-    name = "Legal"
-    url = "/legal/"
+    name = "Privacy"
+    url = "/privacy/"
     weight = 4
 
 [markup]
