@@ -1,6 +1,7 @@
 ---
 title: "Aeva"
-tagline: "Track. Anticipate. Plan."
+tagline: "Symptom tracker for women."
+hero_tagline: "Track. Anticipate. Advocate."
 weight: 2
 status: "in_development"
 icon: ""
@@ -10,6 +11,13 @@ draft: false
 ---
 
 
+### What you get
+
+The details are coming. What I can say: Aeva is built on a health 
+science foundation, with a genuine understanding 
+of what women of any age actually need from a 
+health app, and a deep respect for privacy.
+
 
 ### Why I'm building Aeva
 
@@ -18,12 +26,6 @@ bury the symptom tracker under fertility
 tools, pregnancy features, community forums 
 and endless articles. Others simply don't go deep enough. I wanted an app with a focus on easy and detailed, meaningful symptom tracking. An app built around the woman who just wants to understand her body. I couldn't find one, so I'm building it as a woman who needs it herself.
 
-### What you get
-
-The details are coming. What I can say: Aeva is built on a health 
-science foundation, with a genuine understanding 
-of what women of any age actually need from a 
-health app, and a deep respect for privacy.
 
 ### Privacy and research
 
