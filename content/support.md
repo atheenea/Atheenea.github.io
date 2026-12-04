@@ -1,11 +1,7 @@
 ---
 title: "Support"
-subtitle: "Questions about an app? I'm happy to help."
+subtitle: "Answers to the most common questions about my apps are below. If yours isn't there, you can email me at the bottom of the page."
 ---
-
-## Get in touch
-
-Email me (contact at atheenea dot com) and I'll get back to you within a few days.
 
 ## NextBook
 
@@ -60,3 +56,7 @@ NextBook doesn't connect to any book database. That keeps your list on your phon
 ## Aeva
 
 Aeva is currently in development. Once it launches, support answers will appear here.
+
+## Still need help?
+
+Email me (contact at atheenea dot com) and I'll get back to you.

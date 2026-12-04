@@ -29,12 +29,11 @@ and endless articles. Others simply don't go deep enough. I wanted an app with a
 
 ### Privacy and research
 
-Your data lives on your device by default. 
-No selling, no sharing. That said, women remain 
-underrepresented in health research and Aeva 
-may in future give users the option to 
-contribute anonymised data to women's health 
-research. This is always optional and transparent.
+- Your data stays on your device by default, and no account is needed.
+- No ads, and your data is never sold.
+- Aeva helps you record and prepare. It doesn't diagnose or replace advice from a doctor.
+
+Women remain underrepresented in health research, and Aeva may in future give you the option to contribute anonymised data to women's health research. This is always optional and transparent.
 
 Privacy Policy *(A full privacy policy will be published before launch)*
 <!-- [Privacy Policy](/apps/aeva/privacy/) -->
