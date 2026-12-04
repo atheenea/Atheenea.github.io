@@ -457,7 +457,7 @@ img { display: block; max-width: 100%; }
   align-items: center;
   gap: 4px;
   flex-wrap: wrap;
-  margin-inline-start: -10px;
+  margin-left: -10px;
 }
 
 .footer-links a {
@@ -568,5 +568,5 @@ img { display: block; max-width: 100%; }
     padding-top: 48px;
   }
 
-  .footer-links { margin-left: 0; }
+  .footer-links { margin-left: -10px; }
 }
