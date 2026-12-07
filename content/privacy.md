@@ -24,8 +24,8 @@ I do not use third-party advertising. Some apps may use analytics SDKs to help i
 Each app has its own dedicated privacy page with full details:
 
 - [NextBook Privacy Policy](/apps/nextbook/privacy/)
-- Aeva Privacy Policy *(coming before launch)*
-<!-- - [Aeva Privacy Policy](/apps/aeva/privacy/) *(coming before launch)* -->
+- Avaleen Privacy Policy *(coming before launch)*
+<!-- - [Avaleen Privacy Policy](/apps/aeva/privacy/) *(coming before launch)* -->
 
 ## Contact
 

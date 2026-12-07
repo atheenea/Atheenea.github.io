@@ -22,7 +22,7 @@ to do things better, more intelligently, more
 simply, and more logically. Building digital tools 
 turned out to be a perfect expression of that.
 
-My first app, [NextBook](/apps/nextbook/), came from a simple personal need: a book release reminder I couldn't find. It became my learning ground, from first lines of code to the App Store. But health is where my heart has always been. It's why I'm now building [Aeva](/apps/aeva/), a symptom tracker for women. As a health scientist, I bring a science background to every product decision, which means accuracy and usefulness matter as much to me as user-friendly and beautiful design.
+My first app, [NextBook](/apps/nextbook/), came from a simple personal need: a book release reminder I couldn't find. It became my learning ground, from first lines of code to the App Store. But health is where my heart has always been. It's why I'm now building [Avaleen](/apps/avaleen/), a symptom tracker for women. As a health scientist, I bring a science background to every product decision, which means accuracy and usefulness matter as much to me as user-friendly and beautiful design.
 
 ## Why Atheenea?
 

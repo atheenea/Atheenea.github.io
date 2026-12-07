@@ -53,9 +53,9 @@ Tap the magnifier next to the Watchlist and Archive picker to search both lists 
 
 NextBook doesn't connect to any book database. That keeps your list on your phone, with no account, and it means the dates are the ones you trust. You add exactly the books you care about.
 
-## Aeva
+## Avaleen
 
-Aeva is currently in development. Once it launches, support answers will appear here.
+Avaleen is currently in development. Once it launches, support answers will appear here.
 
 ## Still need help?
 

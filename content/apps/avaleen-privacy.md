@@ -1,7 +1,7 @@
 ---
-title: "Aeva — Privacy Policy"
+title: "Avaleen — Privacy Policy"
 subtitle: "Privacy details will be published before launch."
-url: "/apps/aeva/privacy/"
+url: "/apps/avaleen/privacy/"
 hide_icon: true
 ---
 
@@ -9,7 +9,7 @@ Last updated: June 2026
 
 ## Status
 
-Aeva is currently in development. A full privacy policy will be published here before the app launches.
+Avaleen is currently in development. A full privacy policy will be published here before the app launches.
 
 Atheenea's general commitment applies in the meantime: no personal data is collected beyond what is strictly necessary, no third-party advertising or analytics SDKs are used, and your data belongs to you.
 
@@ -17,7 +17,7 @@ Atheenea's general commitment applies in the meantime: no personal data is colle
 
 Women remain underrepresented in health research. Better data from women's lived experiences could help change that.
 
-Aeva may in the future offer users the option to contribute their anonymised data to women's health research. This would be:
+Avaleen may in the future offer users the option to contribute their anonymised data to women's health research. This would be:
 
 - Entirely optional and based on explicit consent
 - Fully anonymised before any sharing
@@ -31,4 +31,4 @@ This feature is not yet implemented. If and when it is introduced, this privacy 
 
 Questions? Reach out via e-mail (contact at atheenea dot com).
 
-[← Back to Aeva](/apps/aeva/)
+[← Back to Avaleen](/apps/aeva/)
