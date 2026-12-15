@@ -33,7 +33,7 @@ I love reading books and can't wait for the next release. But keeping track of u
 - **Release day notifications**: get notified on the exact day a book or audiobook releases.
 - **Nothing gets forgotten**: books stay on your list until you've got them, then you check them off.
 - **Overview at a glance**: what's out today, what's coming next, and the books still waiting for you.
-- **Search** find any book you added by title, author or note.
+- **Search**: find any book you added by title, author or note.
 
 ### Privacy
 
