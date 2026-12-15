@@ -17,9 +17,9 @@ draft: false
 
 ### How it works
 
-NextBook is a book release reminder for iPhone. Add any book or audiobook you spot and want to follow, set your preferred notification time, and let NextBook do the rest. 
+NextBook is a book release reminder for iPhone. Add any book or audiobook you want to follow, even if it has no release date yet, set your preferred notification time, and let NextBook do the rest.
 
-You’ll get notified on release day. Buy it, borrow it, or wait for a sale: the book stays on your list until you’ve got it. Once you have it, check it off and it moves to your archive. Nothing gets forgotten or lost. And you choose exactly what goes on your watchlist: no automated feeds or algorithm, just the books you actually want.
+You'll be notified on release day. If a book doesn't have a date yet, NextBook reminds you to check back. Buy it, borrow it, or wait for a sale: the book stays on your list until you've got it. Once you have it, check it off and it moves to your archive. Nothing gets forgotten or lost. And you choose exactly what goes on your watchlist: no automated feeds or algorithm, just the books you actually want.
 
 
 ### Why I built NextBook
@@ -29,11 +29,11 @@ I love reading books and can't wait for the next release. But keeping track of u
 
 ### What you get
 
-- **Release day notifications**: get notified on the exact day a book or audiobook releases
-- **Home screen at a glance**: a countdown to your next release, plus counters for books that need your attention
-- **Watchlist and Archive**: books stay on your list until you've got them, then you check them off
-- **Search**: find any book you added by title or author
-- **No release date yet?** Add the book anyway and pick a day to be reminded to check back
+- **Add it before there's a date**: no release date yet? Add the book anyway and pick a day to be reminded to check back.
+- **Release day notifications**: get notified on the exact day a book or audiobook releases.
+- **Nothing gets forgotten**: books stay on your list until you've got them, then you check them off.
+- **Overview at a glance**: what's out today, what's coming next, and the books still waiting for you.
+- **Search** find any book you added by title, author or note.
 
 ### Privacy
 
