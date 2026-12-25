@@ -14,7 +14,7 @@ to do things better, more intelligently, more
 simply, and more logically. Building digital tools 
 turned out to be a perfect expression of that.
 
-My first app, [NextBook](/apps/nextbook/), came from a simple personal need: a book release reminder I couldn't find. It became my learning ground, from first lines of code to the App Store. But health is where my heart has always been. Working with physical therapy patients, I saw how much tracking symptoms matters: it's how you know whether something is actually helping. That's why I'm now building [Avaleen](/apps/avaleen/), a symptom tracker for women. Because it's about health, I hold it to a simple standard: accuracy and usefulness matter as much to me as user-friendly and beautiful design.
+My first app, [NextBook](/apps/nextbook/), came from a simple personal need: a book release reminder I couldn't find. It became my learning ground, from first lines of code to the App Store. [Avaleen](/apps/avaleen/), a symptom tracker for women, comes from a personal need, too: I wanted one I would actually use myself, one that helps me understand my body and is easy and clear to use. As a health scientist, I hold it to a simple standard: accuracy and usefulness matter as much to me as a user-friendly and beautiful design.
 
 ## Why Atheenea?
 
