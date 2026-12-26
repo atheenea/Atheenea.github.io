@@ -391,7 +391,8 @@ img { display: block; max-width: 100%; }
   color: var(--muted);
 }
 
-main:has(> .page-content) {
+main:has(> .page-content),
+main:has(> .app-page--privacy) {
   min-height: 100vh;
   background: linear-gradient(180deg, var(--fade-top) 0%, var(--page-bottom) 100%);
 }

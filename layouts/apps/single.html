@@ -1,5 +1,5 @@
 {{ define "main" }}
-<article class="app-page">
+<article class="app-page{{ if hasSuffix .File.ContentBaseName "-privacy" }} app-page--privacy{{ end }}">
   <section class="app-hero container">
     {{ if not .Params.hide_icon }}
     <div class="app-hero-icon">
