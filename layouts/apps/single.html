@@ -5,8 +5,8 @@
     <div class="app-hero-icon">
       {{ if .Params.icon }}
       {{ $icon := resources.Get .Params.icon }}
-      {{ if $icon }}<img src="{{ $icon.RelPermalink }}" alt="{{ .Title }} icon" />{{ else }}<div class="app-icon-placeholder"></div>{{ end }}
-      {{ else }}<div class="app-icon-placeholder"></div>{{ end }}
+      {{ if $icon }}<img src="{{ $icon.RelPermalink }}" alt="{{ .Title }} icon" />{{ else }}<div class="app-icon-placeholder" aria-hidden="true">{{ substr .Title 0 1 }}</div>{{ end }}
+      {{ else }}<div class="app-icon-placeholder" aria-hidden="true">{{ substr .Title 0 1 }}</div>{{ end }}
     </div>
     {{ end }}
     <div class="app-hero-text">

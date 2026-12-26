@@ -20,7 +20,7 @@
         </div>
         {{ end }}
         {{ else }}
-        <div class="app-icon-placeholder"></div>
+        <div class="app-icon-placeholder" aria-hidden="true">{{ substr .Title 0 1 }}</div>
         {{ end }}
         <div class="app-card-body">
           <h3 class="app-name">{{ .Title }}</h3>

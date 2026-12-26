@@ -1,8 +1,12 @@
 <header class="site-header">
   <nav class="nav container">
     <a href="/" class="nav-logo">
-      {{ $logo := resources.Get "images/Atheenea_Name.png" }}
-      {{ if $logo }}<img src="{{ $logo.RelPermalink }}" alt="Atheenea" class="nav-logo-img" />{{ end }}
+      {{ $logo := resources.Get "images/Atheenea_Name_light.png" }}
+      {{ $logoDark := resources.Get "images/Atheenea_Name_dark.png" }}
+      {{ if $logo }}<picture>
+        {{ with $logoDark }}<source srcset="{{ .RelPermalink }}" media="(prefers-color-scheme: dark)" />{{ end }}
+        <img src="{{ $logo.RelPermalink }}" alt="Atheenea" class="nav-logo-img" />
+      </picture>{{ end }}
     </a>
     <ul class="nav-links">
       {{ range site.Menus.main }}
